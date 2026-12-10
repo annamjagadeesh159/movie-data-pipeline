@@ -1,23 +1,7 @@
-# Virtual environment
-venv/
 .venv/
-
-# Python cache
+venv/
 __pycache__/
 *.pyc
-
-# Environment secrets
 .env
-
-# Database files
-*.db
-*.sqlite3
-
-# Raw datasets
-data/raw/*.csv
-
-# Logs
-*.log
-
-# IDE
+.idea/
 .vscode/
