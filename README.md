@@ -102,7 +102,7 @@ movie-data-pipeline/
 ### 1. Clone the repository
 
 ```bash
-git clone <your-github-repository-url>
+git clone <repo_link>
 cd movie-data-pipeline
 ```
 
@@ -160,14 +160,3 @@ The initial successful pipeline execution processed:
 
 Execution time: approximately 15.91 seconds.
 
-## Future Improvements
-
-- Extend OMDb enrichment to the full dataset while respecting API limits.
-- Add logging and improved error handling.
-- Automate pipeline execution.
-- Add data quality checks and reporting.
-- Build a dashboard for movie analytics.
-
-## Author
-
-Jagadeesh Annam
