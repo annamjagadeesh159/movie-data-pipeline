@@ -10,7 +10,7 @@ from omdb_enrichment import enrich_movies
 def run_pipeline():
 
     
-    print("     MOVIE DATA ETL PIPELINE")
+    print("MOVIE DATA ETL PIPELINE working")
     
 
     start_time = time.time()

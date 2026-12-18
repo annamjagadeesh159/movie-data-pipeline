@@ -156,7 +156,7 @@ The initial successful pipeline execution processed:
 - 19 unique genres
 - 22,050 movie-genre relationships
 - 100,836 ratings
-- 5 movies enriched through OMDb
+- 50 movies enriched through OMDb
 
 Execution time: approximately 15.91 seconds.
 

@@ -10,7 +10,6 @@ FROM movies m
 JOIN ratings r
     ON m.movie_id = r.movie_id
 GROUP BY m.movie_id, m.title
-HAVING COUNT(r.rating) >= 10
 ORDER BY average_rating DESC
 LIMIT 10;
 
@@ -18,14 +17,15 @@ LIMIT 10;
 
 SELECT
     g.genre_name,
-    ROUND(AVG(r.rating), 2) AS average_rating,
-    COUNT(r.rating) AS total_ratings
+    AVG(r.rating) AS average_rating
 FROM genres g
 JOIN movie_genres mg
     ON g.genre_id = mg.genre_id
+JOIN movies m
+    ON mg.movie_id = m.movie_id
 JOIN ratings r
-    ON mg.movie_id = r.movie_id
-GROUP BY g.genre_name
+    ON m.movie_id = r.movie_id
+GROUP BY g.genre_id, g.genre_name
 ORDER BY average_rating DESC
 LIMIT 5;
 
@@ -46,8 +46,7 @@ LIMIT 1;
 
 SELECT
     m.release_year,
-    ROUND(AVG(r.rating), 2) AS average_rating,
-    COUNT(r.rating) AS total_ratings
+    AVG(r.rating) AS average_rating
 FROM movies m
 JOIN ratings r
     ON m.movie_id = r.movie_id

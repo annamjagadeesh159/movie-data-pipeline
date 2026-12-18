@@ -22,8 +22,8 @@ def enrich_movies():
     # Combine movie and IMDb IDs
     movie_data = movies.merge(links, on="movieId")
 
-    # Test with only 5 movies to limit API requests
-    movie_data = movie_data.dropna(subset=["imdbId"]).head(5)
+    # Test with only 50 movies to limit API requests
+    movie_data = movie_data.dropna(subset=["imdbId"]).head(50)
 
     records = []
 
